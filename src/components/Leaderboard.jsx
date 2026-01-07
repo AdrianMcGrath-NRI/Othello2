@@ -3,7 +3,8 @@ import './Leaderboard.css';
 import { getStats } from '../utils/leaderboard';
 
 const Leaderboard = () => {
-  // Initialize stats from localStorage on mount
+  // Initialize stats from localStorage using lazy initializer
+  // Component will remount with new key when stats need to be refreshed
   const [stats] = useState(() => getStats());
 
   const totalGames = stats.wins + stats.losses + stats.ties;
