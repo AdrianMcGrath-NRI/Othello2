@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './Leaderboard.css';
 import { getStats } from '../utils/leaderboard';
 

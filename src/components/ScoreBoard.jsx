@@ -1,4 +1,3 @@
-import React from 'react';
 import './ScoreBoard.css';
 import { BLACK, WHITE } from '../utils/gameLogic';
 

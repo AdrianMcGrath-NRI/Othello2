@@ -1,4 +1,3 @@
-import React from 'react';
 import './Board.css';
 import { EMPTY, BLACK, WHITE } from '../utils/gameLogic';
 
