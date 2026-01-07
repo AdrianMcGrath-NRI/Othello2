@@ -1,0 +1,80 @@
+/* Board styling to match Hasbro Othello game */
+
+.board {
+  display: inline-block;
+  border: 3px solid #2c5f2d;
+  border-radius: 4px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  background-color: #2c5f2d;
+  padding: 4px;
+}
+
+.board-row {
+  display: flex;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background-color: #2e7d32;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 10px 10px;
+  border: 1px solid #1b5e20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.2s;
+}
+
+.cell:hover {
+  background-color: #388e3c;
+}
+
+.cell.legal-move {
+  background-color: #357a38;
+}
+
+.disc {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 
+    inset 0 -2px 4px rgba(0, 0, 0, 0.5),
+    0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.disc-black {
+  background: radial-gradient(circle at 30% 30%, #3a3a3a, #000000);
+  border: 2px solid #1a1a1a;
+}
+
+.disc-white {
+  background: radial-gradient(circle at 30% 30%, #ffffff, #e0e0e0);
+  border: 2px solid #d0d0d0;
+}
+
+.legal-move-indicator {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
